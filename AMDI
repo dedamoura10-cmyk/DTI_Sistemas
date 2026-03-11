@@ -1,0 +1,3 @@
+git remoto adicionar origem https://github.com/dedamoura10-cmyk/DTI_Sistemas.git
+ramo git -M principal
+git push -u origem principal
